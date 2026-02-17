@@ -1,14 +1,14 @@
-\# HomeWork - Learn Git Branching
+# HomeWork - Learn Git Branching
 
 I have completed the levels from the Main and Remote section of Learn Git Branching and in this folder I have stored Base64 encoded Screenshots.
 
 
 
-\## Convert txt file to png
+## Convert txt file to png
 
 
 
-\### Windows (PowerShell)
+### Windows (PowerShell)
 
 
 
@@ -36,7 +36,7 @@ certutil -decode pic2.txt pic2.png
 
 
 
-\### Linux / Mac
+### Linux / Mac
 
 
 
